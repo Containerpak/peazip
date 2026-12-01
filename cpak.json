@@ -4,7 +4,7 @@
   "name": "PeaZip",
   "description": "Archive manager and file compression utility.",
   "version": "11.2.0",
-  "image": "ghcr.io/containerpak/peazip@sha256:9348adffefe3798566f6d501108bb6522ec4e8f7e8116c29ff3f6e17c58f3767",
+  "image": "ghcr.io/containerpak/peazip@sha256:632cfb05b55e0c6158f666f3f51afdd534546fbffadd9c069e035636796aef08",
   "binaries": [
     "/usr/bin/peazip"
   ],
